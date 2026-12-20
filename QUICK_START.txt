@@ -1,0 +1,9 @@
+QUICK START
+
+1. Extract ZIP
+2. Run setup_windows.bat
+3. Run run_windows.bat
+4. Open http://127.0.0.1:5000
+5. Train models
+6. Localize a fault at 0%, 10%, and 20% noise
+7. Open Robustness to compare models

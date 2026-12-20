@@ -1,0 +1,9 @@
+{
+  "dataset": "synthetic_power_fault_training.csv",
+  "scenarios": 1200,
+  "nodes": 25,
+  "robust_val_accuracy": 100.0,
+  "clean_val_accuracy": 100.0,
+  "robust_last_loss": 0.0012,
+  "clean_last_loss": 0.0004
+}
